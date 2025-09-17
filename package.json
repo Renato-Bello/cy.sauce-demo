@@ -1,0 +1,7 @@
+{
+  "name": "cy.saucedemo",
+  "packageManager": "yarn@4.9.4",
+  "devDependencies": {
+    "cypress": "^15.2.0"
+  }
+}
